@@ -10,7 +10,7 @@ Founder at [VGPC](https://verygoodproduct.company/). Ex-[Meta](http://meta.com/)
 ### Projects
 - [pytorch-mini](https://github.com/krjadhav/pytorch-mini): A minimalist PyTorch library inspired by micrograd.
 - [seefood](https://github.com/krjadhav/seefood): The Shazam for Food. Inspired by HBO's Silicon Valley.
-- [mini-renderer](https://github.com/krjadhav/mini-renderer): CPU renderer in Rust that supports wireframe triangles, textured portraits, shadow maps, and ambient occlusion.
+- [mini-renderer](https://github.com/krjadhav/mini-renderer): CPU renderer with wireframes, textured portraits, shadow maps, and ambient occlusion.
 - [rustracer](https://github.com/krjadhav/rustracer): Path tracer in Rust, benchmarked post 2026 hardware.
 - [rusqlite](https://github.com/krjadhav/rusqlite): Experimental SQLite-like database in Rust with an interactive CLI to inspecting B-tree page splits. 
 - [rustnet.io](https://github.com/krjadhav/rusnet.io): Game Networking protocol for my own learning purposes
