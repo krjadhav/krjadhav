@@ -13,6 +13,7 @@ Founder at [VGPC](https://verygoodproduct.company/). Ex-[Meta](http://meta.com/)
 - [mini-renderer](https://github.com/krjadhav/mini-renderer): CPU renderer with wireframes, textured portraits, shadow maps, and ambient occlusion.
 - [rustracer](https://github.com/krjadhav/rustracer): Path tracer in Rust, benchmarked post 2026 hardware.
 - [rusqlite](https://github.com/krjadhav/rusqlite): Experimental SQLite-like database in Rust with an interactive CLI to inspecting B-tree page splits. 
+- [rasenRT](https://github.com/krjadhav/rasenRT): Toy inference engine for running local AI models
 - [rustnet.io](https://github.com/krjadhav/rusnet.io): Game Networking protocol for my own learning purposes
 - [kunai-cli](https://github.com/krjadhav/kunai-cli): A low-memory durable execution-focussed coding agent harness in Rust
 - [kjmalloc](https://github.com/krjadhav/kjmalloc): Experimental heap allocator on linux for studying memory reuse and cross-thread allocation.
