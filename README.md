@@ -2,7 +2,7 @@
 Founder at [VGPC](https://verygoodproduct.company/). Ex-[Meta](http://meta.com/). Founding product engineer at startups across [gaming](https://lilagames.com/), [legal](https://www.contractken.com/), [social](https://www.linkedin.com/company/getscenario-ai/about/) and [AI](https://wingassistant.com/). 
 
 ### Building:
-- [Bonsai](https://github.com/krjadhav/bonsai): Self-Improving Feed Filter for X and LinkedIn.
+- [Bonsai](https://chromewebstore.google.com/detail/icpcgekenandojlhlhbbcojbiacpfdec): Self-Improving Feed Filter for X and LinkedIn.
 - [RestNow](https://www.restnow.xyz/): Smart nudges that remind you to pause, move or breathe while you work.
 - [StayFocussed](https://stayfocussed.verygoodproduct.company/): Context-aware distracting site blocker.
 - [SuperIntuition](https://github.com/Super-Intuition/superintuition): Accelerated-Learning Platform
