@@ -10,12 +10,12 @@ Founder at [VGPC](https://verygoodproduct.company/). Ex-[Meta](http://meta.com/)
 ### Projects
 - [pytorch-mini](https://github.com/krjadhav/pytorch-mini): A minimalist PyTorch library inspired by micrograd.
 - [seefood](https://github.com/krjadhav/seefood): The Shazam for Food. Inspired by HBO's Silicon Valley.
+- [kunai-cli](https://github.com/krjadhav/kunai-cli): A low-memory durable execution-focussed coding agent harness in Rust
 - [mini-renderer](https://github.com/krjadhav/mini-renderer): CPU renderer with wireframes, textured portraits, shadow maps, and ambient occlusion.
 - [rustracer](https://github.com/krjadhav/rustracer): Path tracer in Rust, benchmarked post 2026 hardware.
 - [rusqlite](https://github.com/krjadhav/rusqlite): Experimental SQLite-like database in Rust with an interactive CLI to inspecting B-tree page splits. 
 - [rasenRT](https://github.com/krjadhav/rasenRT): Toy inference engine for running local AI models
 - [rustnet.io](https://github.com/krjadhav/rusnet.io): Game Networking protocol for my own learning purposes
-- [kunai-cli](https://github.com/krjadhav/kunai-cli): A low-memory durable execution-focussed coding agent harness in Rust
 - [kjmalloc](https://github.com/krjadhav/kjmalloc): Experimental heap allocator on linux for studying memory reuse and cross-thread allocation.
 - [lean-proofs](https://github.com/krjadhav/lean-proofs):Puzzles to understand proofs, verified programs, control flows and type theory in Lean.
 - [sgemm-cuda](https://github.com/krjadhav/sgemm-cuda): Progressive SGEMM CUDA kernels to beat cuBLAS FP32 at matched accuracy on SM80+.
